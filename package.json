@@ -1,0 +1,12 @@
+{
+  "name": "smarth-singh-first-app",
+  "version": "1.0.0",
+  "description": "Smarth Singh's first app",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "author": "Smarth Singh",
+  "license": "MIT"
+}
